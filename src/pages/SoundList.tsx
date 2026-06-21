@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 
@@ -31,6 +31,11 @@ export function SoundList() {
   const navigate = useNavigate();
   const [activeSounds, setActiveSounds] = useState<Set<string>>(new Set());
 
+  // 进入时滚动到顶部
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   const toggle = (id: string) => {
     const next = new Set(activeSounds);
     if (next.has(id)) {
@@ -52,7 +57,7 @@ export function SoundList() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-indigo-50/60 via-background to-purple-50/40 pb-8">
       {/* Header */}
-      <header className="px-6 pt-10 pb-4">
+      <header className="sticky top-0 z-20 px-6 pt-10 pb-4 bg-white shadow-sm">
         <div className="flex items-center justify-between mb-2">
           <button
             onClick={() => navigate('/')}

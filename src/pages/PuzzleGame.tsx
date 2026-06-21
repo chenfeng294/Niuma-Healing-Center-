@@ -113,7 +113,7 @@ export function PuzzleGame() {
       </div>
 
       {/* Header */}
-      <header className="relative z-20 flex items-center gap-3 px-6 pt-8 pb-4">
+      <header className="sticky top-0 z-20 flex items-center gap-3 px-6 pt-8 pb-4 bg-white shadow-sm">
         <button
           onClick={() => navigate('/games')}
           className="p-2 -ml-2 text-textPrimary hover:bg-black/5 rounded-full transition-colors"

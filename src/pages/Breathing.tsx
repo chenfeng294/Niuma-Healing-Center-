@@ -118,7 +118,7 @@ export function Breathing() {
       <div className="absolute top-0 left-0 w-80 h-80 bg-teal-200/30 rounded-full -translate-x-1/3 -translate-y-1/3 blur-3xl" />
       <div className="absolute bottom-0 right-0 w-96 h-96 bg-emerald-200/30 rounded-full translate-x-1/3 translate-y-1/3 blur-3xl" />
 
-      <header className="relative z-10 flex items-center justify-between px-6 pt-10 pb-4">
+      <header className="sticky top-0 z-20 flex items-center justify-between px-6 pt-10 pb-4 bg-white shadow-sm">
         <button
           onClick={() => navigate('/')}
           className="p-2 text-textSecondary hover:bg-white/60 rounded-full transition-colors"

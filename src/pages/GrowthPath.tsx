@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 
@@ -75,10 +76,15 @@ const CURRENT_LEVEL = LEVELS.find(l => CURRENT_USE_COUNT < l.target ? false : tr
 export function GrowthPath() {
   const navigate = useNavigate();
 
+  // 进入时滚动到顶部
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
     <div className="min-h-screen bg-gradient-to-b from-lime-50/60 via-emerald-50/40 to-teal-50/40 pb-12">
       {/* Header */}
-      <header className="sticky top-0 z-10 bg-gradient-to-b from-lime-50 to-transparent px-6 pt-8 pb-4">
+      <header className="sticky top-0 z-20 bg-white px-6 pt-8 pb-4 shadow-sm">
         <div className="flex items-center gap-3">
           <button
             onClick={() => navigate('/')}

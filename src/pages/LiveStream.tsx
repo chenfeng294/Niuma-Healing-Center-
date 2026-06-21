@@ -1157,6 +1157,11 @@ export function LiveStream() {
   const [size, setSize] = useState({ w: 1280, h: 720 });
   const scene = SCENES[sceneIdx];
 
+  // 进入时滚动到顶部
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   // 画布尺寸
   useEffect(() => {
     const update = () => {
@@ -1190,11 +1195,11 @@ export function LiveStream() {
   }, [sceneIdx]);
 
   return (
-    <div className="relative min-h-screen w-full overflow-hidden" style={{ background: '#000000' }}>
+    <div className="min-h-screen w-full flex flex-col" style={{ background: '#000000' }}>
       <AnimatePresence mode="wait">
         <motion.div
           key={scene.id}
-          className="absolute inset-0"
+          className="fixed inset-0 z-0"
           initial={{ opacity: 0, filter: 'blur(10px)' }}
           animate={{ opacity: 1, filter: 'blur(0px)' }}
           exit={{ opacity: 0, filter: 'blur(10px)' }}
@@ -1249,11 +1254,11 @@ export function LiveStream() {
       </AnimatePresence>
 
       {/* UI 顶栏 */}
-      <header className="absolute top-0 left-0 right-0 z-30">
-        <div className="flex items-center gap-3 px-6 pt-8 pb-4 bg-gradient-to-b from-black/50 to-transparent backdrop-blur-[1px]">
+      <header className="sticky top-0 z-30 bg-white shadow-sm">
+        <div className="flex items-center gap-3 px-6 pt-8 pb-4">
           <button
             onClick={() => navigate('/')}
-            className="p-2 text-white hover:bg-white/10 rounded-full transition-colors"
+            className="p-2 text-gray-700 hover:bg-gray-100 rounded-full transition-colors"
           >
             <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -1261,18 +1266,18 @@ export function LiveStream() {
           </button>
           <div className="flex-1">
             <div className="flex items-center gap-2 mb-1">
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-red-500/70 text-xs font-bold text-white">
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-red-500/90 text-xs font-bold text-white">
                 <span className="w-1.5 h-1.5 bg-white rounded-full animate-pulse" />
                 LIVE
               </span>
-              <span className="text-xs text-white/70">实时陪伴</span>
+              <span className="text-xs text-gray-500">实时陪伴</span>
             </div>
-            <h1 className="text-white font-serif text-lg font-bold tracking-wide">{scene.title}</h1>
-            <p className="text-xs text-white/70">{scene.subtitle}</p>
+            <h1 className="text-gray-800 font-serif text-lg font-bold tracking-wide">{scene.title}</h1>
+            <p className="text-xs text-gray-500">{scene.subtitle}</p>
           </div>
           <button
             onClick={shuffleScene}
-            className="p-2 text-white hover:bg-white/15 rounded-full transition-colors"
+            className="p-2 text-gray-600 hover:bg-gray-100 rounded-full transition-colors"
             title="切换下一个场景"
           >
             <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -1283,13 +1288,13 @@ export function LiveStream() {
       </header>
 
       {/* 场景标签切换 */}
-      <div className="absolute bottom-24 left-0 right-0 z-20 px-4">
-        <div className="flex gap-1.5 justify-center overflow-x-auto pb-2 scrollbar-hide max-w-4xl mx-auto">
+      <div className="relative z-10 px-4 py-4">
+        <div className="flex gap-1.5 overflow-x-auto pb-2 scrollbar-hide">
           {SCENES.map((s, i) => (
             <motion.button
               key={s.id}
               onClick={() => setSceneIdx(i)}
-              className={`flex-shrink-0 px-3 py-2 rounded-full text-xs font-medium backdrop-blur-md transition-all ${
+              className={`flex-shrink-0 px-4 py-2 rounded-full text-sm font-medium backdrop-blur-md transition-all ${
                 i === sceneIdx
                   ? 'bg-white text-gray-900 shadow-xl scale-105'
                   : 'bg-black/30 text-white/85 hover:bg-black/50 border border-white/10'
@@ -1304,8 +1309,8 @@ export function LiveStream() {
       </div>
 
       {/* 底部信息栏 */}
-      <div className="absolute bottom-6 left-0 right-0 z-20 px-6">
-        <div className="flex items-center justify-center gap-3 text-xs text-white/85 max-w-xl mx-auto flex-wrap">
+      <div className="relative z-10 px-6 pb-12">
+        <div className="flex items-center justify-center gap-3 text-xs text-white/85 flex-wrap">
           <span className="flex items-center gap-2 backdrop-blur-sm px-3 py-1.5 rounded-full bg-black/25 border border-white/5">
             <span className="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-pulse" />
             <span>{1280 + (tick % 120)} 在线陪伴</span>

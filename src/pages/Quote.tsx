@@ -462,7 +462,7 @@ export function QuotePage() {
       </div>
 
       {/* 顶部导航 */}
-      <header className="relative z-20 flex items-center justify-between px-6 pt-10 pb-4">
+      <header className="sticky top-0 z-20 flex items-center justify-between px-6 pt-10 pb-4 bg-white shadow-sm">
         <button
           onClick={() => navigate('/')}
           className="p-3 bg-white/60 backdrop-blur rounded-2xl shadow-sm hover:bg-white/80 transition-colors"

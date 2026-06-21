@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { useStore } from '../store/useStore';
@@ -10,6 +10,11 @@ export function Diary() {
   const [content, setContent] = useState('');
   const [selectedMood, setSelectedMood] = useState<MoodType | null>(null);
   const [showComposer, setShowComposer] = useState(false);
+
+  // 进入时滚动到顶部
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
 
   const moods: MoodType[] = ['happy', 'calm', 'sad', 'angry', 'anxiety', 'tired', 'numb', 'exhausted'];
 
@@ -32,7 +37,7 @@ export function Diary() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-violet-50 via-background to-pink-50 pb-8">
       {/* Header */}
-      <header className="px-6 pt-10 pb-4">
+      <header className="sticky top-0 z-20 px-6 pt-10 pb-4 bg-white shadow-sm">
         <div className="flex items-center justify-between mb-2">
           <button
             onClick={() => navigate('/')}

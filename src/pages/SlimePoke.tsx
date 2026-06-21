@@ -85,7 +85,7 @@ export function SlimePoke() {
     setBlobs([{
       id: blobIdRef.current++,
       x: 50,
-      y: 45,
+      y: 50,
       size: 260,
       color: theme.color,
       gradient: theme.gradient,
@@ -126,8 +126,8 @@ export function SlimePoke() {
     if (pokeCount > 0 && pokeCount % 8 === 0 && blobs.length < 3) {
       const newBlob: Blob = {
         id: blobIdRef.current++,
-        x: 30 + Math.random() * 40,
-        y: 30 + Math.random() * 40,
+        x: 50,
+        y: 50,
         size: 140 + Math.random() * 60,
         color: theme.color,
         gradient: theme.gradient,
@@ -147,7 +147,7 @@ export function SlimePoke() {
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 rounded-full bg-green-200/20 blur-3xl" />
       </div>
 
-      <header className="relative z-20 flex items-center gap-3 px-6 pt-8 pb-4">
+      <header className="sticky top-0 z-20 flex items-center gap-3 px-6 pt-8 pb-4 bg-white shadow-sm">
         <button
           onClick={() => navigate('/games')}
           className="p-2 -ml-2 text-textPrimary hover:bg-black/5 rounded-full transition-colors"
@@ -173,7 +173,7 @@ export function SlimePoke() {
                 setBlobs([{
                   id: blobIdRef.current++,
                   x: 50,
-                  y: 45,
+                  y: 50,
                   size: 260,
                   color: t.color,
                   gradient: t.gradient,
@@ -224,7 +224,7 @@ export function SlimePoke() {
                 setBlobs([{
                   id: blobIdRef.current++,
                   x: 50,
-                  y: 45,
+                  y: 50,
                   size: 260,
                   color: theme.color,
                   gradient: theme.gradient,
@@ -259,7 +259,7 @@ export function SlimePoke() {
         <div
           ref={areaRef}
           onPointerDown={handlePoke}
-          className="relative mx-auto bg-gradient-to-b from-emerald-50 via-teal-50/80 to-green-100/60 backdrop-blur-sm rounded-3xl border-2 border-white/80 shadow-inner overflow-hidden touch-none"
+          className="relative mx-auto bg-gradient-to-b from-emerald-50 via-teal-50/80 to-green-100/60 backdrop-blur-sm rounded-3xl border-2 border-white/80 shadow-inner overflow-hidden touch-none flex items-center justify-center"
           style={{ height: '58vh', maxWidth: '500px', cursor: 'pointer' }}
         >
           <AnimatePresence>
@@ -304,7 +304,7 @@ export function SlimePoke() {
           </div>
 
           <AnimatePresence>
-            {blobs.map(blob => (
+            {blobs.map((blob) => (
               <motion.div
                 key={blob.id}
                 animate={{
@@ -317,11 +317,12 @@ export function SlimePoke() {
                 }}
                 className="absolute"
                 style={{
-                  left: `${blob.x}%`,
-                  top: `${blob.y}%`,
                   width: `${blob.size}px`,
                   height: `${blob.size * 0.85}px`,
-                  transform: 'translate(-50%, -50%)',
+                  left: '50%',
+                  top: '50%',
+                  marginLeft: `${-blob.size / 2}px`,
+                  marginTop: `${-blob.size * 0.85 / 2}px`,
                 }}
               >
                 <div

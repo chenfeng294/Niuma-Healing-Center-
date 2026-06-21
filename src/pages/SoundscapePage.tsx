@@ -133,22 +133,22 @@ export function SoundscapePage() {
       <div className="absolute top-0 left-0 w-96 h-96 bg-white/15 rounded-full -translate-x-1/3 -translate-y-1/3 blur-3xl" />
       <div className="absolute bottom-0 right-0 w-96 h-96 bg-white/10 rounded-full translate-x-1/3 translate-y-1/3 blur-3xl" />
 
-      {/* Header */}
-      <header className="relative z-10 flex items-center justify-between px-6 pt-12 pb-4">
+      {/* Header - Fixed */}
+      <header className="sticky top-0 z-20 flex items-center justify-between px-6 pt-12 pb-4 bg-white shadow-sm">
         <button
           onClick={() => { stopAll(); navigate(-1); }}
-          className="p-2 text-white/90 hover:bg-white/20 rounded-full transition-colors"
+          className="p-2 text-gray-700 hover:bg-gray-100 rounded-full transition-colors"
         >
           <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
           </svg>
         </button>
-        <span className="text-xs text-white/70 font-medium">{activeSounds.size} 个声音</span>
+        <span className="text-xs text-gray-500 font-medium">{activeSounds.size} 个声音</span>
         <div className="w-10" />
       </header>
 
       {/* Main Visual */}
-      <main className="relative z-10 flex-1 overflow-y-auto px-6 pb-24 hide-scrollbar">
+      <main className="relative z-10 flex-1 px-6 pb-24">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}

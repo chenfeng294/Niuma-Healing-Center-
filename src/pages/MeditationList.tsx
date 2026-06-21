@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import meditationsData from '../data/meditations.json';
@@ -19,6 +20,11 @@ export function MeditationList() {
   const navigate = useNavigate();
   const meditations = meditationsData as Meditation[];
 
+  // 进入时滚动到顶部
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   const formatDuration = (sec: number) => {
     const m = Math.floor(sec / 60);
     const s = sec % 60;
@@ -28,7 +34,7 @@ export function MeditationList() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-slate-50 via-background to-teal-50/50 pb-12">
       {/* Header */}
-      <header className="sticky top-0 z-10 bg-gradient-to-b from-slate-50 via-background to-transparent px-6 pt-8 pb-4">
+      <header className="sticky top-0 z-20 bg-white px-6 pt-8 pb-4 shadow-sm">
         <div className="flex items-center gap-3 mb-4">
           <button
             onClick={() => navigate('/')}

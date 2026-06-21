@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 
@@ -60,10 +61,15 @@ const games: {
 export function GamesHub() {
   const navigate = useNavigate();
 
+  // 进入时滚动到顶部
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
     <div className="min-h-screen bg-gradient-to-b from-pink-50/40 via-background to-violet-50/30 pb-12">
       {/* Header */}
-      <header className="sticky top-0 z-10 bg-gradient-to-b from-pink-50/60 via-background to-transparent px-6 pt-8 pb-4">
+      <header className="sticky top-0 z-20 bg-white px-6 pt-8 pb-4 shadow-sm">
         <div className="flex items-center gap-3 mb-4">
           <button
             onClick={() => navigate('/')}

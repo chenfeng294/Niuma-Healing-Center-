@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 
@@ -124,10 +124,15 @@ export function OfflineGuide() {
   const [activeId, setActiveId] = useState(ACTIVITIES[0].id);
   const active = ACTIVITIES.find(a => a.id === activeId)!;
 
+  // 进入时滚动到顶部
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
     <div className="min-h-screen bg-gradient-to-b from-stone-50 via-amber-50/30 to-rose-50/40 pb-12">
       {/* Header */}
-      <header className="sticky top-0 z-10 bg-gradient-to-b from-stone-50 to-transparent px-6 pt-8 pb-4">
+      <header className="sticky top-0 z-20 bg-white px-6 pt-8 pb-4 shadow-sm">
         <div className="flex items-center gap-3">
           <button
             onClick={() => navigate('/')}

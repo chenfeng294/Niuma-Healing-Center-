@@ -212,7 +212,7 @@ export function MeditationPage() {
 
       // 创建泛音（和声）
       audioConfig.harmonics.forEach((ratio, idx) => {
-        audioConfig.baseFreqs.forEach((baseFreq, i) => {
+        audioConfig.baseFreqs.forEach((baseFreq) => {
           const freq = baseFreq * ratio;
           if (freq > 2000) return;  // 限制最高频率
 
@@ -332,7 +332,7 @@ export function MeditationPage() {
       <div className="absolute top-0 left-0 w-80 h-80 bg-gray-800/5 rounded-full -translate-x-1/3 -translate-y-1/3 blur-3xl" />
       <div className="absolute bottom-0 right-0 w-96 h-96 bg-gray-800/5 rounded-full translate-x-1/3 translate-y-1/3 blur-3xl" />
 
-      <header className="relative z-10 flex items-center justify-between px-6 pt-12 pb-4">
+      <header className="sticky top-0 z-20 flex items-center justify-between px-6 pt-12 pb-4 bg-white shadow-sm">
         <button
           onClick={() => { setIsPlaying(false); stopAudio(); navigate(-1); }}
           className="p-2 text-gray-700 hover:bg-gray-800/10 rounded-full transition-colors"
@@ -345,7 +345,7 @@ export function MeditationPage() {
         <div className="w-10" />
       </header>
 
-      <main className="relative z-10 flex-1 flex flex-col items-center justify-center px-6">
+      <main className="relative z-10 flex-1 flex flex-col items-center justify-center px-6 pb-24">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}

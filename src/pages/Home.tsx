@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
+import { useStore } from '../store/useStore';
+import type { MoodType } from '../data/types';
 
 interface NavCard {
   id: string;
@@ -41,20 +43,22 @@ const GROWTH_FEATURES: NavCard[] = [
 
 export function Home() {
   const navigate = useNavigate();
+  const { setCurrentMood } = useStore();
   const [showMoodPicker, setShowMoodPicker] = useState(false);
 
-  const moods = [
-    { label: '开心', emoji: '😊', gradient: 'from-yellow-200 to-orange-200' },
-    { label: '平静', emoji: '🌿', gradient: 'from-emerald-200 to-teal-200' },
-    { label: '低落', emoji: '😔', gradient: 'from-blue-200 to-indigo-200' },
-    { label: '烦躁', emoji: '😤', gradient: 'from-red-200 to-orange-200' },
-    { label: '焦虑', emoji: '😰', gradient: 'from-orange-200 to-rose-200' },
-    { label: '疲惫', emoji: '😫', gradient: 'from-purple-200 to-pink-200' },
-    { label: '麻木', emoji: '😶', gradient: 'from-slate-200 to-gray-300' },
-    { label: '崩溃', emoji: '💔', gradient: 'from-rose-300 to-pink-400' },
+  const moods: { label: string; emoji: string; gradient: string; moodType: MoodType }[] = [
+    { label: '开心', emoji: '😊', gradient: 'from-yellow-200 to-orange-200', moodType: 'happy' },
+    { label: '平静', emoji: '🌿', gradient: 'from-emerald-200 to-teal-200', moodType: 'calm' },
+    { label: '低落', emoji: '😔', gradient: 'from-blue-200 to-indigo-200', moodType: 'sad' },
+    { label: '烦躁', emoji: '😤', gradient: 'from-red-200 to-orange-200', moodType: 'angry' },
+    { label: '焦虑', emoji: '😰', gradient: 'from-orange-200 to-rose-200', moodType: 'anxiety' },
+    { label: '疲惫', emoji: '😫', gradient: 'from-purple-200 to-pink-200', moodType: 'tired' },
+    { label: '麻木', emoji: '😶', gradient: 'from-slate-200 to-gray-300', moodType: 'numb' },
+    { label: '崩溃', emoji: '💔', gradient: 'from-rose-300 to-pink-400', moodType: 'exhausted' },
   ];
 
-  const handleMoodSelect = (_label: string) => {
+  const handleMoodSelect = (moodType: MoodType) => {
+    setCurrentMood(moodType);
     setShowMoodPicker(false);
     setTimeout(() => navigate('/recommend'), 200);
   };
@@ -300,7 +304,7 @@ export function Home() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: i * 0.03 }}
                   whileTap={{ scale: 0.9 }}
-                  onClick={() => handleMoodSelect(mood.label)}
+                  onClick={() => handleMoodSelect(mood.moodType)}
                   className={`flex flex-col items-center p-3 rounded-2xl bg-gradient-to-br ${mood.gradient} shadow-sm hover:shadow-md transition-all`}
                 >
                   <span className="text-3xl mb-1.5">{mood.emoji}</span>

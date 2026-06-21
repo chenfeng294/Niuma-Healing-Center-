@@ -132,7 +132,7 @@ export function PimpleSqueeze() {
         <div className="absolute bottom-32 right-6 w-40 h-40 rounded-full bg-pink-200/40 blur-2xl" />
       </div>
 
-      <header className="relative z-20 flex items-center gap-3 px-6 pt-8 pb-4">
+      <header className="sticky top-0 z-20 flex items-center gap-3 px-6 pt-8 pb-4 bg-white shadow-sm">
         <button onClick={() => navigate('/games')} className="p-2 -ml-2 text-textPrimary hover:bg-black/5 rounded-full transition-colors">
           <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
