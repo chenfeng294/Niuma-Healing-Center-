@@ -1,0 +1,106 @@
+[
+  {
+    "id": "emergency-5min",
+    "title": "5 分钟紧急安魂曲",
+    "description": "当你感到焦虑或失控时，用这个练习将自己锚定到当下。",
+    "duration": 300,
+    "scene": "emergency",
+    "sceneLabel": "紧急疗愈",
+    "visualTheme": {
+      "from": "from-rose-100",
+      "to": "to-pink-300",
+      "emoji": "🫧"
+    }
+  },
+  {
+    "id": "morning-3min",
+    "title": "清晨 3 分钟唤醒",
+    "description": "用轻柔的呼吸迎接新的一天，让身心慢慢苏醒。",
+    "duration": 180,
+    "scene": "morning",
+    "sceneLabel": "清晨",
+    "visualTheme": {
+      "from": "from-amber-100",
+      "to": "to-orange-200",
+      "emoji": "🌅"
+    }
+  },
+  {
+    "id": "lunch-5min",
+    "title": "午休 5 分钟重置",
+    "description": "将疲惫的上午卸下，为下午重新注满能量。",
+    "duration": 300,
+    "scene": "lunch",
+    "sceneLabel": "午休",
+    "visualTheme": {
+      "from": "from-emerald-100",
+      "to": "to-teal-200",
+      "emoji": "🍃"
+    }
+  },
+  {
+    "id": "meeting-3min",
+    "title": "会议前 3 分钟冷静",
+    "description": "开会前平复心跳，用清晰的头脑面对挑战。",
+    "duration": 180,
+    "scene": "meeting",
+    "sceneLabel": "会议前",
+    "visualTheme": {
+      "from": "from-slate-100",
+      "to": "to-slate-300",
+      "emoji": "💼"
+    }
+  },
+  {
+    "id": "commute-10min",
+    "title": "通勤 10 分钟正念",
+    "description": "把挤地铁的时间变成移动禅修，不再因拥挤焦虑。",
+    "duration": 600,
+    "scene": "commute",
+    "sceneLabel": "通勤",
+    "visualTheme": {
+      "from": "from-violet-100",
+      "to": "to-purple-200",
+      "emoji": "🚇"
+    }
+  },
+  {
+    "id": "overtime-8min",
+    "title": "加班 8 分钟充电",
+    "description": "当身心俱疲无法继续，用这个练习快速恢复能量。",
+    "duration": 480,
+    "scene": "overtime",
+    "sceneLabel": "加班",
+    "visualTheme": {
+      "from": "from-indigo-100",
+      "to": "to-indigo-300",
+      "emoji": "⚡"
+    }
+  },
+  {
+    "id": "sleep-10min",
+    "title": "睡前 10 分钟褪黑",
+    "description": "放下一天的思绪，让身体自然过渡到睡眠状态。",
+    "duration": 600,
+    "scene": "sleep",
+    "sceneLabel": "睡前",
+    "visualTheme": {
+      "from": "from-slate-200",
+      "to": "to-slate-400",
+      "emoji": "🌙"
+    }
+  },
+  {
+    "id": "calm-7min",
+    "title": "7 分钟呼吸平复",
+    "description": "简单的呼吸节奏练习，帮助从烦躁回到平静。",
+    "duration": 420,
+    "scene": "calm",
+    "sceneLabel": "放松",
+    "visualTheme": {
+      "from": "from-teal-100",
+      "to": "to-cyan-200",
+      "emoji": "🌿"
+    }
+  }
+]

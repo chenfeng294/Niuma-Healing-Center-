@@ -1,0 +1,262 @@
+[
+  {
+    "id": "quote-1",
+    "content": "你不需要改变世界，只需要给自己一个暂停。",
+    "mood": "温和",
+    "visualTheme": {
+      "bgFrom": "from-amber-50",
+      "bgTo": "to-orange-100",
+      "cardGradient": "from-amber-100 to-orange-200",
+      "accent": "#d97706",
+      "emoji": "☀️",
+      "illustration": "sun"
+    }
+  },
+  {
+    "id": "quote-2",
+    "content": "今天辛苦了。允许自己休息，不是偷懒，是自爱。",
+    "mood": "放松",
+    "visualTheme": {
+      "bgFrom": "from-rose-50",
+      "bgTo": "to-pink-100",
+      "cardGradient": "from-rose-100 to-pink-200",
+      "accent": "#e11d48",
+      "emoji": "🌸",
+      "illustration": "flower"
+    }
+  },
+  {
+    "id": "quote-3",
+    "content": "情绪只是过客，它们会来，也会走。你是它们的主人。",
+    "mood": "觉察",
+    "visualTheme": {
+      "bgFrom": "from-sky-50",
+      "bgTo": "to-cyan-100",
+      "cardGradient": "from-sky-100 to-cyan-200",
+      "accent": "#0284c7",
+      "emoji": "☁️",
+      "illustration": "cloud"
+    }
+  },
+  {
+    "id": "quote-4",
+    "content": "不必每天都元气满满，偶尔的低落也是真实的你。",
+    "mood": "安心",
+    "visualTheme": {
+      "bgFrom": "from-violet-50",
+      "bgTo": "to-purple-100",
+      "cardGradient": "from-violet-100 to-purple-200",
+      "accent": "#7c3aed",
+      "emoji": "🌙",
+      "illustration": "moon"
+    }
+  },
+  {
+    "id": "quote-5",
+    "content": "你已经在前进的路上了。慢一点也没关系。",
+    "mood": "鼓励",
+    "visualTheme": {
+      "bgFrom": "from-emerald-50",
+      "bgTo": "to-teal-100",
+      "cardGradient": "from-emerald-100 to-teal-200",
+      "accent": "#059669",
+      "emoji": "🌿",
+      "illustration": "leaves"
+    }
+  },
+  {
+    "id": "quote-6",
+    "content": "深呼吸。这一刻，你很安全。",
+    "mood": "呼吸",
+    "visualTheme": {
+      "bgFrom": "from-blue-50",
+      "bgTo": "to-indigo-100",
+      "cardGradient": "from-blue-100 to-indigo-200",
+      "accent": "#4f46e5",
+      "emoji": "🫁",
+      "illustration": "breathe"
+    }
+  },
+  {
+    "id": "quote-7",
+    "content": "不要为没有发生的事提前焦虑，也不要为已经发生的事过度自责。",
+    "mood": "释然",
+    "visualTheme": {
+      "bgFrom": "from-teal-50",
+      "bgTo": "to-cyan-100",
+      "cardGradient": "from-teal-100 to-cyan-200",
+      "accent": "#0d9488",
+      "emoji": "🌊",
+      "illustration": "wave"
+    }
+  },
+  {
+    "id": "quote-8",
+    "content": "你比你想象的更强大。只是今天，可以稍微脆弱一点。",
+    "mood": "力量",
+    "visualTheme": {
+      "bgFrom": "from-orange-50",
+      "bgTo": "to-amber-100",
+      "cardGradient": "from-orange-100 to-amber-200",
+      "accent": "#ea580c",
+      "emoji": "🌻",
+      "illustration": "sunflower"
+    }
+  },
+  {
+    "id": "quote-9",
+    "content": "每一个平凡的日子，都值得被认真对待，包括今天。",
+    "mood": "日常",
+    "visualTheme": {
+      "bgFrom": "from-lime-50",
+      "bgTo": "to-green-100",
+      "cardGradient": "from-lime-100 to-green-200",
+      "accent": "#16a34a",
+      "emoji": "🌱",
+      "illustration": "plant"
+    }
+  },
+  {
+    "id": "quote-10",
+    "content": "如果累了，就休息。地球不会因为你暂停一秒而停止转动。",
+    "mood": "放松",
+    "visualTheme": {
+      "bgFrom": "from-indigo-50",
+      "bgTo": "to-violet-100",
+      "cardGradient": "from-indigo-100 to-violet-200",
+      "accent": "#6366f1",
+      "emoji": "🌏",
+      "illustration": "earth"
+    }
+  },
+  {
+    "id": "quote-11",
+    "content": "你不需要向任何人证明自己的价值。你的存在本身就有意义。",
+    "mood": "自爱",
+    "visualTheme": {
+      "bgFrom": "from-fuchsia-50",
+      "bgTo": "to-pink-100",
+      "cardGradient": "from-fuchsia-100 to-pink-200",
+      "accent": "#db2777",
+      "emoji": "💗",
+      "illustration": "heart"
+    }
+  },
+  {
+    "id": "quote-12",
+    "content": "今天的情绪，无论好坏，都是独属于你的珍贵体验。",
+    "mood": "觉察",
+    "visualTheme": {
+      "bgFrom": "from-rose-50",
+      "bgTo": "to-red-100",
+      "cardGradient": "from-rose-100 to-red-200",
+      "accent": "#dc2626",
+      "emoji": "🍂",
+      "illustration": "leaf"
+    }
+  },
+  {
+    "id": "quote-13",
+    "content": "允许自己说「不」，是对自己最大的尊重。",
+    "mood": "边界",
+    "visualTheme": {
+      "bgFrom": "from-purple-50",
+      "bgTo": "to-fuchsia-100",
+      "cardGradient": "from-purple-100 to-fuchsia-200",
+      "accent": "#9333ea",
+      "emoji": "🛡️",
+      "illustration": "shield"
+    }
+  },
+  {
+    "id": "quote-14",
+    "content": "生活不只有KPI，还有日落与晚风。",
+    "mood": "日常",
+    "visualTheme": {
+      "bgFrom": "from-amber-50",
+      "bgTo": "to-rose-100",
+      "cardGradient": "from-amber-100 to-rose-200",
+      "accent": "#e11d48",
+      "emoji": "🌇",
+      "illustration": "sunset"
+    }
+  },
+  {
+    "id": "quote-15",
+    "content": "你不是一个工具。你是有情绪、有温度、有故事的人。",
+    "mood": "温和",
+    "visualTheme": {
+      "bgFrom": "from-cyan-50",
+      "bgTo": "to-sky-100",
+      "cardGradient": "from-cyan-100 to-sky-200",
+      "accent": "#0284c7",
+      "emoji": "🐚",
+      "illustration": "shell"
+    }
+  },
+  {
+    "id": "quote-16",
+    "content": "愿你的夜晚柔软如棉，愿你的清晨温柔如诗。",
+    "mood": "祝福",
+    "visualTheme": {
+      "bgFrom": "from-slate-50",
+      "bgTo": "to-indigo-100",
+      "cardGradient": "from-slate-100 to-indigo-200",
+      "accent": "#4338ca",
+      "emoji": "⭐",
+      "illustration": "star"
+    }
+  },
+  {
+    "id": "quote-17",
+    "content": "工作是做不完的，但你是可以被好好照顾的。",
+    "mood": "提醒",
+    "visualTheme": {
+      "bgFrom": "from-yellow-50",
+      "bgTo": "to-amber-100",
+      "cardGradient": "from-yellow-100 to-amber-200",
+      "accent": "#d97706",
+      "emoji": "☕",
+      "illustration": "coffee"
+    }
+  },
+  {
+    "id": "quote-18",
+    "content": "有时候你需要的不是答案，而是一个可以安静呼吸的空间。",
+    "mood": "空间",
+    "visualTheme": {
+      "bgFrom": "from-blue-50",
+      "bgTo": "to-cyan-100",
+      "cardGradient": "from-blue-100 to-cyan-200",
+      "accent": "#0891b2",
+      "emoji": "🌬️",
+      "illustration": "wind"
+    }
+  },
+  {
+    "id": "quote-19",
+    "content": "世界很快，但你可以很慢。这不是落后，是选择。",
+    "mood": "安心",
+    "visualTheme": {
+      "bgFrom": "from-green-50",
+      "bgTo": "to-emerald-100",
+      "cardGradient": "from-green-100 to-emerald-200",
+      "accent": "#047857",
+      "emoji": "🐢",
+      "illustration": "turtle"
+    }
+  },
+  {
+    "id": "quote-20",
+    "content": "愿你被这个世界温柔以待，但首先，请温柔地对待自己。",
+    "mood": "祝福",
+    "visualTheme": {
+      "bgFrom": "from-pink-50",
+      "bgTo": "to-rose-100",
+      "cardGradient": "from-pink-100 to-rose-200",
+      "accent": "#e11d48",
+      "emoji": "💖",
+      "illustration": "sparkle"
+    }
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "rain",
+    "type": "rain",
+    "name": "雨",
+    "icon": "🌧️",
+    "description": "细雨敲窗，适合阅读和睡眠",
+    "visualTheme": {
+      "from": "from-sky-400",
+      "to": "to-slate-600",
+      "emoji": "🌧️"
+    }
+  },
+  {
+    "id": "forest",
+    "type": "forest",
+    "name": "森林",
+    "icon": "🌲",
+    "description": "风吹过树叶的沙沙声，宁静自在",
+    "visualTheme": {
+      "from": "from-emerald-400",
+      "to": "to-teal-700",
+      "emoji": "🌲"
+    }
+  },
+  {
+    "id": "waves",
+    "type": "waves",
+    "name": "海浪",
+    "icon": "🌊",
+    "description": "有节奏的海浪声，像在海边漫步",
+    "visualTheme": {
+      "from": "from-cyan-400",
+      "to": "to-blue-700",
+      "emoji": "🌊"
+    }
+  },
+  {
+    "id": "wind",
+    "type": "wind",
+    "name": "微风",
+    "icon": "🌬️",
+    "description": "轻柔的风声，帮助放松身心",
+    "visualTheme": {
+      "from": "from-blue-300",
+      "to": "to-indigo-500",
+      "emoji": "🌬️"
+    }
+  },
+  {
+    "id": "fire",
+    "type": "fire",
+    "name": "篝火",
+    "icon": "🔥",
+    "description": "温暖的噼啪声，冬日的陪伴",
+    "visualTheme": {
+      "from": "from-orange-400",
+      "to": "to-red-700",
+      "emoji": "🔥"
+    }
+  },
+  {
+    "id": "cafe",
+    "type": "cafe",
+    "name": "咖啡馆",
+    "icon": "☕",
+    "description": "模糊的人声和杯盏声，专注的背景",
+    "visualTheme": {
+      "from": "from-amber-400",
+      "to": "to-amber-800",
+      "emoji": "☕"
+    }
+  },
+  {
+    "id": "stream",
+    "type": "stream",
+    "name": "溪流",
+    "icon": "💧",
+    "description": "潺潺流水，清新自然",
+    "visualTheme": {
+      "from": "from-teal-300",
+      "to": "to-cyan-700",
+      "emoji": "💧"
+    }
+  },
+  {
+    "id": "thunder",
+    "type": "thunder",
+    "name": "雷雨",
+    "icon": "⛈️",
+    "description": "远处雷声滚滚，适合深度睡眠",
+    "visualTheme": {
+      "from": "from-slate-500",
+      "to": "to-slate-800",
+      "emoji": "⛈️"
+    }
+  },
+  {
+    "id": "bowl",
+    "type": "bowl",
+    "name": "颂钵",
+    "icon": "🔔",
+    "description": "持续的泛音振荡，深度冥想",
+    "visualTheme": {
+      "from": "from-amber-300",
+      "to": "to-orange-700",
+      "emoji": "🔔"
+    }
+  },
+  {
+    "id": "bells",
+    "type": "bells",
+    "name": "风铃",
+    "icon": "🎐",
+    "description": "清脆的铃声随风而来",
+    "visualTheme": {
+      "from": "from-violet-300",
+      "to": "to-fuchsia-600",
+      "emoji": "🎐"
+    }
+  },
+  {
+    "id": "birds",
+    "type": "birds",
+    "name": "鸟鸣",
+    "icon": "🐦",
+    "description": "清晨的小鸟歌声，自然清新",
+    "visualTheme": {
+      "from": "from-yellow-300",
+      "to": "to-green-600",
+      "emoji": "🐦"
+    }
+  },
+  {
+    "id": "piano",
+    "type": "piano",
+    "name": "钢琴",
+    "icon": "🎹",
+    "description": "缓慢的钢琴旋律，诗意与宁静",
+    "visualTheme": {
+      "from": "from-indigo-400",
+      "to": "to-purple-800",
+      "emoji": "🎹"
+    }
+  }
+]
