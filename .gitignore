@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Parent directory artifacts
+/.codex/
+/.claude/
+/.gemini/
+/.cursorrules/
+/.cursor/
